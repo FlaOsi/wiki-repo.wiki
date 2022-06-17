@@ -1,1 +1,1 @@
-![Logo](images/logo_stargazers_bug.svg)
+![Logo](images/PAM-L-Def.svg)
