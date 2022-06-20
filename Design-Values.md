@@ -5,3 +5,6 @@ Osirium is slick and intuitive. It's easy to do what I want with focus and preci
 
 # Complete and coherent
 Osirium offers a visually seamless experience across platforms. I can work in many platforms and still have a consistent Osirium experience. 
+
+# Fit for purpose
+Our features possess qualities that ideal for a given use, situation, and group of customers
