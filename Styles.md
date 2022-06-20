@@ -12,9 +12,7 @@ If you are using a frontend kit, use the Sass variables provided rather than cop
 |-------------------|-----------------------------------|----------------|
 |![image](https://user-images.githubusercontent.com/49647078/174646463-9701cce7-ce0e-4af5-8fe6-899a20f3176a.png)|`$osi-text-colour`                 |`​#0a0a0a`       |   
 |![image](https://user-images.githubusercontent.com/49647078/174646569-6102ff44-7f01-4183-a17c-699e23e019e3.png)|`$osi-text-colour-secondary`       |`​#818181`       |         
-<svg height="210" width="500">
-  <polygon points="200,10 250,190 160,210" style="fill:lime;stroke:purple;stroke-width:1" />
-</svg>
+
 # Images
 
 # Layout
