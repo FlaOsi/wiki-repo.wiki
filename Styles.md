@@ -10,8 +10,8 @@ If you are using a frontend kit, use the Sass variables provided rather than cop
 ## Text
 |Sample             |Saas variable                      |Hex             |   
 |-------------------|-----------------------------------|----------------|
-|                   |`$osi-text-colour`                 |`​#0a0a0a`       |   
-|                   |`$osi-text-colour-secondary`       |`​#818181`       |         
+|▀                  |`$osi-text-colour`                 |`​#0a0a0a`       |   
+|▀                  |`$osi-text-colour-secondary`       |`​#818181`       |         
 
 # Images
 
