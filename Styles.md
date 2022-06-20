@@ -8,10 +8,10 @@ You must make sure that the contrast ration of text and interactive elements in 
 If you are using a frontend kit, use the Sass variables provided rather than copying the hexadecimal (hex) colour values. For example, use `$osi-brand-colour-primary` rather than `#003388`. This means that your service will always use the most recent colour palette whenever you update. Only use the variables in the context they’re designed for. In all other cases, you should reference the colour palette directly. For example, if you wanted to use red, you should use `$osi-colour("red")` rather than `$osi-error-colour`.
 
 ## Text
-|Sampl              |Saas variable            |Hex             |   
-|-------------------|-------------------------|----------------|
-|                   |`$osi-text-colour`       |`​#0a0a0a`       |   
-|                   |`$osi-text-colour`       |`​#0a0a0a`       |         
+|Sample             |Saas variable                      |Hex             |   
+|-------------------|-----------------------------------|----------------|
+|                   |`$osi-text-colour`                 |`​#0a0a0a`       |   
+|                   |`$osi-text-colour-secondary`       |`​#818181`       |         
 
 # Images
 
